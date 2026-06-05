@@ -1,0 +1,207 @@
+﻿{
+    "OtherTools":  {
+                       "SevenZip":  {
+                                        "Status":  "Not Installed",
+                                        "Path":  null,
+                                        "Version":  null
+                                    },
+                       "FFmpeg":  {
+                                      "Status":  "Not Installed",
+                                      "Path":  null,
+                                      "Version":  null
+                                  },
+                       "curl":  {
+                                    "Status":  "In PATH",
+                                    "Path":  "D:\\anaconda3\\Library\\bin\\curl.exe",
+                                    "Version":  "curl 8.12.1 (Windows) libcurl/8.12.1 Schannel zlib/1.2.13 zstd/1.5.6 libssh2/1.11.1\r\nRelease-Date: 2025-02-13\r\nProtocols: dict file ftp ftps gopher gophers http https imap imaps ipfs ipns mqtt pop3 pop3s rtsp scp sftp smb smbs smtp smtps telnet tftp ws wss\r\nFeatures: alt-svc AsynchDNS HSTS HTTPS-proxy IPv6 Kerberos Largefile libz NTLM SPNEGO SSL SSPI threadsafe Unicode UnixSockets zstd"
+                                }
+                   },
+    "EnvSnapshot":  {
+                        "JAVA_HOME":  "C:\\Program Files\\Java\\jdk1.8.0_281",
+                        "PATH":  [
+                                     "D:\\anaconda3",
+                                     "D:\\anaconda3\\Library\\mingw-w64\\bin",
+                                     "D:\\anaconda3\\Library\\usr\\bin",
+                                     "D:\\anaconda3\\Library\\bin",
+                                     "D:\\anaconda3\\Scripts",
+                                     "D:\\anaconda3\\bin",
+                                     "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath",
+                                     "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath",
+                                     "D:\\软件安装文件\\VM虚拟机\\bin",
+                                     "%SystemR",
+                                     "ot%\\system32",
+                                     "C:\\Windows",
+                                     "C:\\Windows\\System32\\Wbem",
+                                     "C:\\Windows\\System32\\WindowsPowerShell\\v1.0",
+                                     "C:\\Windows\\System32\\OpenSSH",
+                                     "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR",
+                                     "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common",
+                                     "D:\\软件安装文件\\乌龟git\\bin",
+                                     "D:\\软件安装文件\\Git\\cmd",
+                                     "C:\\Program Files\\Java\\jdk1.8.0_281\\bin",
+                                     "C:\\Program Files\\Java\\jdk1.8.0_281\\jre\\bin",
+                                     "E:\\apache-maven-3.9.9\\bin",
+                                     "C:\\Windows\\system32",
+                                     "D:\\anaconda3",
+                                     "D:\\anaconda3\\Scripts",
+                                     "D:\\anaconda3\\Library\\bin",
+                                     "D:\\anaconda3\\Library\\mingw-w64\\bin",
+                                     "D:\\anaconda3\\Library\\usr\\bin",
+                                     "C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\Scripts",
+                                     "D:\\软件安装文件\\go\\bin",
+                                     "C:\\Program Files\\Docker\\Docker\\resources\\bin",
+                                     "C:\\Program Files\\nodejs",
+                                     "D:\\anaconda3",
+                                     "D:\\anaconda3\\Library\\mingw-w64\\bin",
+                                     "D:\\anaconda3\\Library\\usr\\bin",
+                                     "D:\\anaconda3\\Library\\bin",
+                                     "D:\\anaconda3\\Scripts",
+                                     "D:\\anaconda3\\bin",
+                                     "D:\\anaconda3\\condabin",
+                                     "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath",
+                                     "C:\\Program Files\\Common Files\\Oracle\\Java\\javapath",
+                                     "D:\\软件安装文件\\VM虚拟机\\bin",
+                                     "%SystemR",
+                                     "ot%\\system32",
+                                     "C:\\Windows",
+                                     "C:\\Windows\\System32\\Wbem",
+                                     "C:\\Windows\\System32\\WindowsPowerShell\\v1.0",
+                                     "C:\\Windows\\System32\\OpenSSH",
+                                     "C:\\Program Files\\NVIDIA Corporation\\NVIDIA App\\NvDLISR",
+                                     "C:\\Program Files (x86)\\NVIDIA Corporation\\PhysX\\Common",
+                                     "D:\\软件安装文件\\乌龟git\\bin",
+                                     "D:\\软件安装文件\\Git\\cmd",
+                                     "C:\\Program Files\\Java\\jdk1.8.0_281\\bin",
+                                     "C:\\Program Files\\Java\\jdk1.8.0_281\\jre\\bin",
+                                     "E:\\apache-maven-3.9.9\\bin",
+                                     "C:\\Windows\\system32",
+                                     "D:\\anaconda3",
+                                     "D:\\anaconda3\\Scripts",
+                                     "D:\\anaconda3\\Library\\bin",
+                                     "D:\\anaconda3\\Library\\mingw-w64\\bin",
+                                     "D:\\anaconda3\\Library\\usr\\bin",
+                                     "C:\\Users\\Administrator\\AppData\\Roaming\\Python\\Python313\\Scripts",
+                                     "D:\\软件安装文件\\go\\bin",
+                                     "C:\\Program Files\\Docker\\Docker\\resources\\bin",
+                                     "C:\\Program Files\\nodejs",
+                                     "C:\\Users\\Administrator\\AppData\\Local\\Microsoft\\WindowsApps",
+                                     "D:\\软件安装文件\\IntelliJ IDEA 2024.3.1\\bin",
+                                     ".",
+                                     "D:\\软件安装文件\\IntelliJ IDEA Community Edition 2024.3.1\\bin",
+                                     ".",
+                                     "D:\\软件安装文件\\Microsoft VS Code\\bin",
+                                     "E:\\configFile\\MinGW\\bin",
+                                     "C:\\Users\\Administrator\\go\\bin",
+                                     "C:\\Program Files\\Google\\Chrome\\Application",
+                                     "C:\\Users\\Administrator\\AppData\\Roaming\\npm",
+                                     "D:\\软件安装文件\\WorkBuddy\\bin",
+                                     "E:\\nodejs",
+                                     "E:\\npm-global"
+                                 ],
+                        "PYTHONPATH":  null,
+                        "GOPATH":  "D:\\code\\go"
+                    },
+    "UserName":  "Administrator",
+    "PackageManagers":  {
+                            "pnpm":  {
+                                         "Status":  "Not Installed",
+                                         "Path":  null,
+                                         "Version":  null
+                                     },
+                            "yarn":  {
+                                         "Status":  "Not Installed",
+                                         "Path":  null,
+                                         "Version":  null
+                                     },
+                            "pip":  {
+                                        "Status":  "In PATH",
+                                        "Path":  "D:\\anaconda3\\Scripts\\pip.exe",
+                                        "Version":  "pip 25.1 from D:\\anaconda3\\Lib\\site-packages\\pip (python 3.13)"
+                                    },
+                            "npm":  {
+                                        "GlobalPath":  "E:\\npm-global",
+                                        "Status":  "In PATH",
+                                        "Path":  "E:\\nodejs\\npm.cmd",
+                                        "Version":  "10.8.2"
+                                    }
+                        },
+    "ComputerName":  "JUNGLE024",
+    "Compilers":  {
+                      "Node_js":  {
+                                      "Status":  "In PATH",
+                                      "Path":  "E:\\nodejs\\node.exe",
+                                      "Version":  "v20.19.0"
+                                  },
+                      "Go":  {
+                                 "Status":  "In PATH",
+                                 "Path":  "D:\\软件安装文件\\go\\bin\\go.exe",
+                                 "Version":  ""
+                             },
+                      "Java":  {
+                                   "Status":  "In PATH",
+                                   "Path":  "C:\\Program Files (x86)\\Common Files\\Oracle\\Java\\javapath\\java.exe",
+                                   "Version":  ""
+                               },
+                      "Rust":  {
+                                   "Status":  "Not Installed",
+                                   "Path":  null,
+                                   "Version":  null
+                               },
+                      "Python":  {
+                                     "Status":  "In PATH",
+                                     "Path":  "D:\\anaconda3\\python.exe",
+                                     "Version":  "Python 3.13.5"
+                                 }
+                  },
+    "OS":  "Microsoft Windows 11 家庭中文版",
+    "ScanTime":  "2026-03-29 19:43:07",
+    "Databases":  {
+                      "PostgreSQL":  {
+                                         "Status":  "Not Installed",
+                                         "Path":  null,
+                                         "Version":  null
+                                     },
+                      "Redis":  {
+                                    "Status":  "Not Installed",
+                                    "Path":  null,
+                                    "Version":  null
+                                },
+                      "MySQL":  {
+                                    "Status":  "Not Installed",
+                                    "Path":  null,
+                                    "Version":  null
+                                },
+                      "MongoDB":  {
+                                      "Status":  "Not Installed",
+                                      "Path":  null,
+                                      "Version":  null
+                                  }
+                  },
+    "DevTools":  {
+                     "Git":  {
+                                 "Status":  "In PATH",
+                                 "Path":  "D:\\软件安装文件\\Git\\cmd\\git.exe",
+                                 "Version":  "git version 2.49.0.windows.1"
+                             },
+                     "Docker":  {
+                                    "Status":  "Not Installed",
+                                    "Path":  null,
+                                    "Version":  null
+                                },
+                     "Gradle":  {
+                                    "Status":  "Not Installed",
+                                    "Path":  null,
+                                    "Version":  null
+                                },
+                     "VSCode":  {
+                                    "Status":  "In PATH",
+                                    "Path":  "D:\\软件安装文件\\Microsoft VS Code\\bin\\code.cmd",
+                                    "Version":  "1.109.5\r\n072586267e68ece9a47aa43f8c108e0dcbf44622\r\nx64"
+                                },
+                     "Maven":  {
+                                   "Status":  "In PATH",
+                                   "Path":  "E:\\apache-maven-3.9.9\\bin\\mvn.cmd",
+                                   "Version":  "Apache Maven 3.9.9 (8e8579a9e76f7d015ee5ec7bfcdc97d260186937)\r\nMaven home: E:\\apache-maven-3.9.9\r\nJava version: 1.8.0_281, vendor: Oracle Corporation, runtime: C:\\Program Files\\Java\\jdk1.8.0_281\\jre\r\nDefault locale: zh_CN, platform encoding: GBK\r\nOS name: \"windows 10\", version: \"10.0\", arch: \"amd64\", family: \"windows\""
+                               }
+                 }
+}
